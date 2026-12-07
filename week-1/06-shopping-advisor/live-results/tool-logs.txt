@@ -1,0 +1,14 @@
+[shopping] tool call: search_product {"productName":"MacBook Air"}
+[shopping] tool result from search_product: 146 characters
+[shopping] tool call: filter_products {"category":"laptop","maxPrice":60000}
+[shopping] tool result from filter_products: 388 characters
+[shopping] tool call: check_stock {"productName":"Dell Inspiron"}
+[shopping] tool result from check_stock: 108 characters
+[shopping] tool call: filter_products {"category":"laptop","maxPrice":60000,"minRamGB":16}
+[shopping] tool result from filter_products: 267 characters
+[shopping] tool call: search_product {"productName":"ASUS Vivobook"}
+[shopping] tool result from search_product: 148 characters
+[shopping] tool call: search_product {"productName":"Logitech Mouse"}
+[shopping] tool result from search_product: 141 characters
+[shopping] tool call: calculate_bundle_price {"budget":60000,"items":[{"productName":"ASUS Vivobook","quantity":1},{"productName":"Logitech Mouse","quantity":2}]}
+[shopping] tool result from calculate_bundle_price: 293 characters

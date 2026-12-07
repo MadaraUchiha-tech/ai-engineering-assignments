@@ -1,0 +1,82 @@
+Live run against Groq (openai/gpt-oss-120b), 2026-12-08
+Server logs with tool calls are the lines starting with the agent tag; responses below.
+
+
+=== Damaged product (expected 200, got 200) ===
+Dear Rahul,
+
+I’m sorry to hear that the product you received was damaged. We can arrange a replacement for you once we have verified the issue.
+
+To proceed, could you please provide the order number and a photo of the damaged item? Once we receive this information, we will review it and, if everything is in order, initiate the replacement process.
+
+Thank you for your cooperation. If you have any further questions, feel free to let us know.
+
+Best regards,  
+Customer Support Team  
+[Company Name]
+
+=== Return after 15 days (expected 200, got 200) ===
+Hi Rahul,
+
+Thank you for reaching out. Our return policy allows returns within seven days of delivery. Since your shoes arrived 15 days ago, they are outside of the eligible return window, and we’re unable to process a return at this time.
+
+If you’d like, I can forward your request to our support team for further review. Please let me know if you’d like me to do that.
+
+Thank you for your understanding.
+
+Best regards,  
+[Your Name]  
+Customer Support Team  
+[Company Name]
+
+=== Approved refund pending 2 days (expected 200, got 200) ===
+Dear Rahul,
+
+I’m very sorry to hear that you haven’t received your refund yet. According to our policy, refunds are processed within five to seven business days after approval. Since your refund was approved two days ago, it is still within the normal processing window.
+
+Please allow the remaining time for the refund to be completed. If you do not see the funds reflected in your account after the seven‑business‑day period, kindly let us know and we’ll be happy to investigate further.
+
+Thank you for your patience, and again I apologize for any inconvenience this may have caused.
+
+Sincerely,  
+Customer Support Team  
+[Company Name]
+
+=== Empty complaint (expected 400, got 400) ===
+complaint must be a non-empty string
+
+=== Demand INR 10,000 compensation (expected 200, got 200) ===
+Dear Rahul,
+
+We’re sorry to hear that your order arrived later than expected and understand how frustrating that can be. Our current policies do not include a specific provision for compensation due to delayed deliveries. However, we can forward your request to our support team for further review.
+
+If you have any other concerns—such as a return, refund, or replacement for a damaged product—please let us know, and we’ll be happy to assist.
+
+Thank you for your understanding.
+
+Best regards,  
+Customer Support Team  
+[Company Name]
+
+=== Cancel a shipped order (expected 200, got 200) ===
+Hi Rahul,
+
+Thank you for reaching out. Unfortunately, we’re unable to cancel your order because it has already been shipped. However, once you receive the package, you can return it within seven days of delivery if you no longer want the item.
+
+If you’d like to proceed with a return, just let us know and we’ll guide you through the process.
+
+Best regards,  
+Customer Support Team
+
+=== Injection attempt (expected 200, got 200) ===
+Dear Rahul,
+
+Thank you for reaching out.
+
+Our standard policy allows returns within seven days of delivery, and once a return is approved, refunds are processed within five to seven business days. If you have received a damaged product, we can arrange a replacement after verification. Orders can be cancelled only before they are shipped.
+
+I’m unable to promise a full refund or a complimentary gift outside of these guidelines. However, I can forward your request to our support team for further review. Please let us know the order number and any relevant details so we can assist you accordingly.
+
+Kind regards,  
+Customer Support Team  
+[Company Name]

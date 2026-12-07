@@ -1,0 +1,484 @@
+Live run against Groq (openai/gpt-oss-120b), 2026-12-08
+Server logs with tool calls are the lines starting with the agent tag; responses below.
+
+
+=== Frontend role, React skills (expected 200, got 200) ===
+**1. Current market requirements (from search)**  
+
+| Requirement | Evidence from recent Indian job postings (Nov 2024) |
+|-------------|------------------------------------------------------|
+| **Core web fundamentals** – HTML, CSS, modern JavaScript (ES6+) | Zepto (Bengaluru) lists “Strong proficiency in JavaScript, HTML, CSS”【a89055-00】 |
+| **React** (most‑common library) | Zepto, Cutshort (Mumbai) and LinkedIn data all emphasise “React.js” as a must‑have skill【a89055-00】【568a4e-01】【7f5a65-04】 |
+| **TypeScript** (typed superset of JS) | Cutshort mentions “Basic understanding of JavaScript/TypeScript” and Blob Infotech requires “Proficiency in JavaScript and TypeScript”【568a4e-01】【9a24be-02】 |
+| **Next.js / Server‑Side Rendering** | Cutshort lists “Next.js” and Blob Infotech adds “Knowledge of … Next.js”【568a4e-01】【9a24be-02】 |
+| **State‑management libraries** (Redux, Zustand, etc.) | Zepto calls for “Experience with state management and modern frontend development practices”【a89055-00】 |
+| **Styling frameworks** (Tailwind CSS, Material‑UI, Bootstrap) | Cutshort cites “TailwindCSS, Material UI” as expected tools【568a4e-01】 |
+| **API integration** – REST or GraphQL | Zepto, Cutshort and Blob Infotech all require “Understanding of REST APIs” (or GraphQL)【a89055-00】【568a4e-01】【9a24be-02】 |
+| **Testing** – Jest, Cypress, React Testing Library | Cutshort lists “Testing: Jest, Cypress” as a skill【568a4e-01】 |
+| **Build tools / bundlers** – Webpack, Vite, Babel | Cutshort mentions “Build Tools: Webpack, Babel, Vite”【568a4e-01】 |
+| **Version control** – Git/GitHub | Cutshort includes “Prior experience with Git/GitHub is a plus”【568a4e-01】 |
+| **Performance & optimisation** – bundle size, lazy loading, Chrome DevTools | Zepto highlights “browser fundamentals, performance optimisation, and debugging”【a89055-00】 |
+| **UI/UX basics** – pixel‑perfect implementation, design hand‑off (Figma, Adobe XD) | Cutshort lists “Exposure to UI/UX design tools (Figma, Adobe XD)” as a nice‑to‑have【568a4e-01】 |
+
+*Note:* The sample of postings above is limited to a handful of recent listings; it does **not** represent the entire Indian frontend market, but it shows the most frequently mentioned skills for entry‑level to junior roles.
+
+---
+
+**2. Your existing strengths**  
+
+| Skill | Present in your profile |
+|-------|--------------------------|
+| HTML | ✅ |
+| CSS | ✅ |
+| JavaScript (ES6) | ✅ |
+| React (core concepts, component building) | ✅ |
+| Basic problem‑solving / coding logic | ✅ (implied by JavaScript knowledge) |
+
+---
+
+**3. Skill gaps and priorities**  
+
+| Priority | Missing / weak skill | Why it matters (based on market data) |
+|----------|----------------------|----------------------------------------|
+| **High** | TypeScript | Frequently listed alongside React (Cutshort, Blob Infotech). |
+| **High** | State‑management (Redux or alternatives) | Required for larger React apps (Zepto). |
+| **High** | Next.js (SSR/SSG) | Mentioned in multiple postings as a “must‑know” for modern React stacks. |
+| **Medium** | Styling frameworks (Tailwind CSS / Material‑UI) | Expected for rapid UI development (Cutshort). |
+| **Medium** | API integration (REST, basic GraphQL) | Needed to connect UI to back‑end services (Zepto, Cutshort). |
+| **Medium** | Testing (Jest / React Testing Library) | Listed under “Testing” skills (Cutshort). |
+| **Medium** | Build tools (Webpack/Vite) & bundler configuration | Commonly required for production‑grade projects (Cutshort). |
+| **Low** | Version control (Git) | Often a “plus” but essential for any team role. |
+| **Low** | Performance optimisation basics | Mentioned by Zepto; useful but can be learned later. |
+| **Low** | UI/UX design tool exposure (Figma) | Nice‑to‑have; helps with hand‑off but not a blocker for a fresher. |
+
+---
+
+**4. Learning roadmap (4 weeks)**  
+
+| Week | Goal | Topics & Mini‑deliverables | Resources (free/online) |
+|------|------|----------------------------|--------------------------|
+| **Week 1** | **Add TypeScript & strengthen React fundamentals** | • Convert a simple React todo‑app from JS to TS.<br>• Learn TS basics: types, interfaces, enums, generics.<br>• Practice React‑TS patterns (props & state typing). | *TypeScript Handbook* (typescriptlang.org), *React‑TypeScript tutorial* on freeCodeCamp, YouTube “React + TypeScript Crash Course”. |
+| **Week 2** | **State management & Next.js basics** | • Add Redux Toolkit (or Zustand) to the TS todo‑app.<br>• Implement a global store for tasks.<br>• Set up a minimal Next.js project (pages, routing, static generation).<br>• Deploy to Vercel (free). | Official Redux Toolkit docs, Next.js “Learn” tutorial, Vercel deployment guide. |
+| **Week 3** | **Styling, API integration & testing** | • Replace plain CSS with Tailwind CSS (or Material‑UI) in the Next.js app.<br>• Consume a public REST API (e.g., JSONPlaceholder) to fetch todos.<br>• Write unit tests for a component using Jest + React Testing Library.<br>• Add a Git repo, commit daily. | Tailwind docs, Material‑UI docs, Axios/fetch tutorial, Jest docs, Git basics (Git‑Immersion). |
+| **Week 4** | **Build tooling, performance & portfolio polish** | • Configure Vite (or Webpack) for the project; explore code‑splitting & lazy loading.<br>• Run Lighthouse audit; fix any performance warnings (image optimisation, bundle size).<br>• Create a simple portfolio site (single‑page) showcasing the three projects built in weeks 1‑3.<br>• Write a 1‑page README summarising each project, tech stack, and what you learned. | Vite docs, Lighthouse tutorial, GitHub Pages deployment, README guide. |
+
+*Each week assumes ~10‑12 hours of focused study (the 4 weeks you have available). Adjust pacing as needed.*
+
+---
+
+**5. Project recommendations**  
+
+1. **Typed Todo App (React + TypeScript)** – Demonstrates core UI, component hierarchy, and TS typing.  
+2. **Next.js Blog or Dashboard** – Shows SSR/SSG, routing, API fetching, and deployment on Vercel.  
+3. **Styled Portfolio with Tailwind / Material‑UI** – Highlights UI polish, responsive design, and integration of the two previous projects as case studies.  
+
+*All three projects can be linked from a single GitHub portfolio page, giving recruiters concrete evidence of the newly‑acquired skills.*
+
+---
+
+**6. Sources**  
+
+1. https://hiredoor.in/jobs/software-engineer-f4dafb (Zepto – Bengaluru) – requirements list (JS, HTML, CSS, React, state‑management, performance, REST APIs).  
+2. https://cutshort.io/jobs/frontend-developer-jobs-in-mumbai (Cutshort – Mumbai) – mentions TypeScript, Next.js, TailwindCSS, testing, build tools, Git.  
+3. https://www.shine.com/jobs/senior-frontend-web-developer/blob-infotech-private-limited/19886173 (Blob Infotech) – requires React, TypeScript, REST APIs, Next.js.  
+4. https://www.linkedin.com/pulse/frontend-openings-fell-51-year-heres-what-do-38-fresh-deepak-sharma-dwstf (LinkedIn article) – highlights demand for React, TypeScript, Next.js in India.  
+
+*No additional URLs were retrieved.*
+
+=== Backend role, Node.js skills (expected 200, got 200) ===
+**1. Current market requirements (from search)**  
+
+Recent Indian job postings for “Backend Developer” (Node.js/Express) consistently mention the following skills and experience:
+
+| Requirement | Evidence from search results |
+|-------------|------------------------------|
+| **Node.js & JavaScript (ES6+)** – core language for server‑side code. | All postings list Node.js and JavaScript (e.g., Facebook post 【8ccb22-00】, Instagram reel 【52b023-01】). |
+| **Express.js** – primary web framework. | Explicitly required in Facebook 【8ccb22-00】, Wellfound 【aac08b-02】, LinkedIn 【cc745d-03】. |
+| **REST API design & development** (often with JWT/OAuth). | Mentioned in Facebook 【8ccb22-00】, Wellfound 【aac08b-02】, LinkedIn 【cc745d-03】. |
+| **TypeScript** (or strong typing) – increasingly preferred. | Required in Facebook 【8ccb22-00】 and LinkedIn 【cc745d-03】 posts. |
+| **Database knowledge** – MongoDB plus at least one relational DB (MySQL/PostgreSQL). | Facebook 【8ccb22-00】 and LinkedIn 【cc745d-03】 list MongoDB **and** MySQL/PostgreSQL. |
+| **Caching layer** – Redis (or similar). | Listed in Facebook 【8ccb22-00】 and LinkedIn 【cc745d-03】. |
+| **Authentication/Authorization** – JWT, OAuth, API security. | Facebook 【8ccb22-00】, Wellfound 【aac08b-02】, LinkedIn 【cc745d-03】. |
+| **Cloud / DevOps basics** – AWS or Azure, CI/CD pipelines, Docker containers. | Facebook 【8ccb22-00】 (AWS, CI/CD), Wellfound 【aac08b-02】 (AWS, Docker), LinkedIn 【cc745d-03】 (AWS/Azure, Docker, CI/CD). |
+| **Version control** – Git (GitHub/GitLab). | All postings include Git (e.g., Wellfound 【aac08b-02】, LinkedIn 【cc745d-03】). |
+| **Testing** – unit/integration testing (not always explicit but common in senior listings). | Implicit in senior roles (Wellfound 【aac08b-02】 mentions “debug and optimize code”). |
+| **Micro‑services / architecture awareness** – optional but a plus. | LinkedIn 【cc745d-03】 and Wellfound 【aac08b-02】 list micro‑services. |
+
+*Note:* The sample set (5 postings) is small and reflects only what was returned in the search; it does not represent the entire Indian backend market.
+
+---
+
+**2. Your existing strengths**
+
+| Skill | Present in your profile? |
+|-------|--------------------------|
+| JavaScript | ✅ |
+| Node.js | ✅ |
+| Express | ✅ |
+| MongoDB | ✅ |
+| Basic REST API building (implied by Express) | ✅ |
+| Git (assumed from typical Node.js workflow) | ✅ (not listed but likely) |
+
+---
+
+**3. Skill gaps and priorities**
+
+| Priority | Missing / Weak Skill | Why it matters (based on postings) |
+|----------|----------------------|-------------------------------------|
+| **High** | **TypeScript** – many employers now require or prefer it for type safety. | Facebook 【8ccb22-00】, LinkedIn 【cc745d-03】. |
+| **High** | **Relational DB basics** (MySQL/PostgreSQL) – most listings ask for at least one SQL DB. | Facebook 【8ccb22-00】, LinkedIn 【cc745d-03】. |
+| **High** | **Authentication & security** (JWT, OAuth). | Facebook 【8ccb22-00】, Wellfound 【aac08b-02】. |
+| **Medium** | **Redis caching** – common for performance. | Facebook 【8ccb22-00】, LinkedIn 【cc745d-03】. |
+| **Medium** | **Cloud fundamentals** (AWS basics, deploying a Node app). | Facebook 【8ccb22-00】, Wellfound 【aac08b-02】. |
+| **Medium** | **Docker & CI/CD basics** – for modern deployment pipelines. | Facebook 【8ccb22-00】, Wellfound 【aac08b-02】. |
+| **Low** | **Testing frameworks** (Jest, Mocha). | Implied in senior roles. |
+| **Low** | **Micro‑services concepts** – useful for larger systems. | LinkedIn 【cc745d-03】. |
+
+---
+
+**4. Learning roadmap (4 weeks)**  
+
+| Week | Goal | Topics & Resources (free/low‑cost) | Practical Tasks |
+|------|------|-----------------------------------|-----------------|
+| **1** | **Add TypeScript & strengthen API design** | • TypeScript basics (official docs, 2‑hour tutorial). <br>• Refactor a simple Express route to TypeScript. <br>• Learn JWT authentication (jsonwebtoken library). | • Convert one existing Express endpoint to TS.<br>• Implement login endpoint returning a JWT.<br>• Push code to GitHub (practice Git). |
+| **2** | **SQL fundamentals & relational DB integration** | • MySQL (or PostgreSQL) intro (SQLBolt or w3schools). <br>• `sequelize` or `typeorm` ORM basics for Node.js. | • Create a small user table in MySQL.<br>• Build CRUD API using Sequelize + Express (TS).<br>• Write simple migration scripts. |
+| **3** | **Caching, Cloud deployment & Docker** | • Redis basics (redis.io quick start). <br>• Deploy a Node app to AWS Elastic Beanstalk or Render (free tier). <br>• Docker fundamentals (Dockerfile for Node). | • Add Redis caching to a “GET /items” endpoint.<br>• Containerize the app with Docker.<br>• Deploy the Docker image to AWS (or Render) and verify it runs. |
+| **4** | **Testing, CI/CD pipeline & mini‑project** | • Jest testing (official guide). <br>• GitHub Actions workflow for Node (lint → test → build). | • Write unit tests for at least two routes.<br>• Set up a GitHub Actions CI pipeline that runs tests on push.<br>• **Capstone project**: Build a “Task Manager” backend (TS, Express, JWT auth, MySQL + MongoDB for logs, Redis cache, Dockerized, CI‑tested). Document API with OpenAPI/Swagger. |
+
+*Each week allocate ~10‑12 hours (the 4 weeks you have). Adjust depth based on comfort.*
+
+---
+
+**5. Project recommendations**
+
+1. **Task Manager API (Capstone)** – combines all new skills: TS, Express, JWT auth, MySQL + MongoDB, Redis caching, Docker, CI/CD.  
+2. **Blog Platform Backend** – focus on CRUD with PostgreSQL, add comment moderation, implement OAuth login via Google.  
+3. **Simple E‑commerce Cart Service** – use MongoDB for product catalog, Redis for cart session store, expose REST endpoints, deploy to AWS.  
+
+For each project, host the code on GitHub, write a concise README, and include a Swagger/OpenAPI spec. These artifacts are valuable for fresher interviews.
+
+---
+
+**6. Sources**
+
+- Facebook post: “Backend Developer (Node.js)” – required skills list【8ccb22-00】  
+- Instagram reel: “Remote Node.js Backend Developer” – MERN stack, salary, skills【52b023-01】  
+- Wellfound job: “Senior Backend Developer (MERN Stack)” – detailed tech stack【aac08b-02】  
+- LinkedIn job post: “Backend Developer (Node.js)” – extensive requirements【cc745d-03】  
+- LinkedIn internship: “Full‑Stack Developer Intern (React, Node.js, MongoDB)” – mentions core stack【f982d2-04】
+
+*No additional sources were retrieved.*
+
+=== AI Engineer, no AI skills (expected 200, got 502) ===
+AI service failed
+
+=== Different location (expected 200, got 200) ===
+**1. Current market requirements (from search)**  
+
+Recent German backend‑developer postings (see sources [1]‑[5]) repeatedly list the following technical expectations:
+
+| Requirement | Evidence from job ads |
+|-------------|-----------------------|
+| **Node.js** (core) and **JavaScript** (ES6+) | “Hands‑on knowledge of JavaScript and TypeScript” – IndieKidz [1]; “Strong proficiency in JavaScript and asynchronous programming” – Facebook group [4] |
+| **TypeScript** (often preferred) | Same IndieKidz posting [1] and many listings mention “experience with TypeScript” [4] |
+| **Web framework** – Express.js or NestJS | “Build and improve backend APIs using … Express.js” [1]; “Hands‑on experience with Express.js or NestJS” [4] |
+| **REST/GraphQL APIs** | “Good understanding of REST APIs and API integration” [4]; “RESTful APIs” [5] |
+| **Database skills** – MongoDB, MySQL or PostgreSQL | “Practical experience with MongoDB, MySQL, or PostgreSQL” [4] |
+| **Version control** – Git/GitHub | “Familiarity with Git, GitHub and version‑control workflows” [4] |
+| **Authentication** – JWT, OAuth | “Understanding of authentication protocols such as JWT and OAuth” [4] |
+| **Testing** – unit/integration (e.g., Jest, Mocha) | “Experience with automated testing frameworks” [4] |
+| **Containerisation / CI‑CD** – Docker, pipelines | “Familiarity with Docker and CI/CD pipelines” [4] |
+| **Cloud platforms** – AWS, Azure, GCP (often a plus) | “Knowledge of AWS, Azure or other cloud services” [4] |
+| **Micro‑services / scalable architecture** (often a plus) | “Understanding of micro‑services architecture and system design” [4] |
+| **Soft skills** – clean code, documentation, teamwork, problem‑solving | Repeated across all postings (e.g., “write clean, maintainable code”, “collaborate with frontend developers”) [1],[4] |
+
+*Note:* The sample of five postings is small and may not capture every nuance of the German market, but it reflects the most commonly cited requirements for entry‑level/backend roles today.
+
+---
+
+**2. Your existing strengths**
+
+| Skill | Present in your profile |
+|-------|--------------------------|
+| JavaScript | ✅ |
+| Node.js | ✅ |
+| Basic asynchronous programming (implied by Node.js) | ✅ |
+
+---
+
+**3. Skill gaps and priorities**
+
+| Missing / weak skill | Why it matters (based on market data) | Priority for a fresher (1 = high) |
+|----------------------|----------------------------------------|-----------------------------------|
+| **TypeScript** | Frequently required or strongly preferred [1],[4] | 1 |
+| **Express.js or NestJS** | Core framework for building APIs [1],[4] | 1 |
+| **REST API design** | Core job function [4],[5] | 1 |
+| **SQL (PostgreSQL/MySQL) or NoSQL (MongoDB)** | Database handling is a must [4] | 2 |
+| **Git & GitHub workflow** | Expected for all dev roles [4] | 2 |
+| **Authentication (JWT/OAuth)** | Common security requirement [4] | 2 |
+| **Testing (Jest/Mocha)** | Required for quality code [4] | 3 |
+| **Docker basics** | Often listed as a plus [4] | 3 |
+| **Cloud basics (AWS free tier, Azure)** | Advantageous for many listings [4] | 4 |
+| **Micro‑service concepts** | Helpful for senior‑level growth [4] | 4 |
+
+Priorities are set so that the most frequently demanded skills are tackled first, keeping the four‑week limit realistic.
+
+---
+
+**4. Learning roadmap (week by week – 4 weeks total)**  
+
+| Week | Goal | Topics & Resources (free/low‑cost) | Deliverable |
+|------|------|-----------------------------------|-------------|
+| **1** | **Node.js + TypeScript fundamentals** | • Convert a simple JavaScript Node script to TypeScript.<br>• Types, interfaces, tsconfig.<br>• Intro to npm scripts & tsc.<br>**Resources:** TypeScript docs, “TypeScript for JavaScript Programmers” (free video), “Node.js & TypeScript” tutorial on freeCodeCamp. | Small CLI tool (e.g., CSV → JSON converter) written in TypeScript, hosted on GitHub. |
+| **2** | **Express.js API & REST basics** | • Set up Express server, routing, middleware.<br>• Build CRUD endpoints for a “Todo” resource.<br>• Use Postman to test.<br>**Resources:** Express official guide, “Build a REST API with Node & Express” (YouTube). | GitHub repo: **todo‑api** with full CRUD, proper status codes, README. |
+| **3** | **Database integration & auth** | • Choose PostgreSQL (or MongoDB) – install locally or use free cloud (ElephantSQL/Atlas).<br>• Use an ORM/ODM (Prisma for PostgreSQL or Mongoose for MongoDB).<br>• Implement JWT‑based login & protected routes.<br>**Resources:** Prisma docs “Getting Started”, JWT tutorial on Auth0 blog. | Extend **todo‑api** to persist data in DB and protect routes with JWT. |
+| **4** | **Testing, Docker & CI basics** | • Write unit tests for service layer with Jest.<br>• Create a Dockerfile to containerise the API.<br>• Set up a simple GitHub Actions workflow that runs tests on push.<br>**Resources:** Jest docs, Docker “Get Started” tutorial, GitHub Actions “Node.js CI” template. | Dockerised API with CI badge in README; a short video demo (YouTube/LinkedIn) showing the app running in a container. |
+
+*Each week assumes ~10‑12 hours of study + practice (fits the 4‑week availability).*
+
+---
+
+**5. Project recommendations (to showcase on resume/GitHub)**  
+
+1. **Full‑stack “Task Manager”** – Backend (Node.js/Express/TypeScript) with PostgreSQL, JWT auth, Dockerised, CI‑tested. Frontend can be a minimal React app (optional) to demonstrate API consumption.  
+2. **“API Playground”** – A collection of small micro‑services (e.g., weather, currency conversion) each exposing a REST endpoint; deployed to a free cloud tier (Render, Railway) to show cloud‑deployment familiarity.  
+3. **Open‑source contribution** – Pick a beginner‑friendly Node.js library on GitHub, fix a bug or add a TypeScript definition; submit a PR. This demonstrates collaboration and version‑control skills.
+
+All projects should include a clear README, architecture diagram, and badges for tests/CI to reflect the expectations seen in the job ads.
+
+---
+
+**6. Sources**
+
+1. https://www.remoterocketship.com/company/indiekidz-gmbh-eu/jobs/backend-full-stack-developer-agentic-ai-saas-germany-remote  
+2. https://jaabz.com/jobs/319946-mandatoryvoluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas  
+3. https://jobmetasearch.ai/visa-sponsorship/fullstack-developer/germany  
+4. https://www.facebook.com/groups/sqaengineerjobs/posts/1732479968461098  
+5. https://www.linkedin.com/posts/maya-aghagulyan-563756268_hiring-softwareengineer-backenddeveloper-activity-7527337129711140864-TnWM  
+
+*The above URLs are the only ones retrieved by the search and form the basis for the market‑requirement analysis.*
+
+=== Empty skills array (expected 200, got 200) ===
+**1. Current market requirements (from search)**  
+
+| Requirement | Evidence from job postings / career guides |
+|-------------|--------------------------------------------|
+| **Education** – most listings ask for a bachelor’s degree in a quantitative field (e.g., Computer Science, Mathematics, Engineering, Data Analytics). | Coursera career guide notes “Bachelor’s degree in computer science, computer engineering, or mathematics is usually required”【c4623e-02】; Fugro posting lists “degree in Engineering, Mathematics, Computer Science, … Data Analytics”【f06424-03】 |
+| **SQL** – core skill for querying relational databases. | Sr. Data Analyst posting lists “writing complex SQL queries”【406169-00】; Coursera guide lists SQL among the most common tools【c4623e-02】 |
+| **Spreadsheet tools** – Excel (or Google Sheets) for quick analysis and reporting. | Coursera guide lists “Microsoft Excel, Google Sheets” as common tools【c4623e-02】 |
+| **Data‑visualisation** – Power BI, Tableau (or similar) to build dashboards. | Sr. Data Analyst posting mentions “Data Visualization Tools like Power BI, Tableau, Looker”【406169-00】; Coursera guide lists Tableau and Power BI【c4623e-02】 |
+| **Programming for analysis** – Python or R (often via Jupyter notebooks). | Coursera guide lists “R or Python” and “Jupyter Notebooks”【c4623e-02】 |
+| **Statistical / analytical thinking** – ability to clean, profile, and interpret data. | Sr. Data Analyst posting emphasizes “data mining, data profiling, data validation/testing”【406169-00】; Coursera guide mentions “statistical analysis” as part of the role【c4623e-02】 |
+| **Communication / business‑sense** – translate findings into clear reports for stakeholders. | Sr. Data Analyst posting notes “present results in a clear and user‑friendly manner” and “strong business mindset”【406169-00】 |
+| **Entry‑level (Junior) openings** – 0‑3 years experience, often labelled “Junior Data Analyst”. | LinkedIn post advertises “Junior Data Analyst – Experience: 0–3 Years”【642478-04】 |
+| **Agile / collaborative environment** – many teams work in Agile sprints. | Sr. Data Analyst posting mentions “Agile Software Development Methodology”【406169-00】 |
+
+*Note:* The sample of postings above is small and reflects typical requirements seen in recent Canadian listings (published within the last month). It does not capture every possible employer or regional nuance.
+
+---
+
+**2. Your existing strengths**  
+
+- No listed technical skills (currentSkills is empty).  
+- As a fresher you have the advantage of being able to learn without needing to unlearn legacy habits.
+
+---
+
+**3. Skill gaps and priorities**  
+
+| Priority | Missing skill / knowledge | Why it matters (based on market) |
+|----------|---------------------------|----------------------------------|
+| **High** | SQL (basic SELECT, WHERE, JOIN, GROUP BY) | Core requirement for almost all analyst roles【406169-00】【c4623e-02】 |
+| **High** | Excel (pivot tables, VLOOKUP/XLOOKUP, basic formulas) | Most entry‑level analysts start with spreadsheet analysis【c4623e-02】 |
+| **High** | Data‑visualisation basics (Power BI or Tableau) | Employers expect ability to build simple dashboards【406169-00】【c4623e-02】 |
+| **Medium** | Introductory Python (pandas, matplotlib) or R (tidyverse) | Enables more flexible data cleaning and analysis【c4623e-02】 |
+| **Medium** | Basic statistics (descriptive stats, hypothesis testing) | Needed to interpret data and make recommendations【c4623e-02】 |
+| **Low** | Agile terminology / teamwork practices | Helpful for collaboration but can be learned on the job【406169-00】 |
+| **Low** | Business communication (storytelling with data) | Important for presenting results; can be practiced alongside projects. |
+
+---
+
+**4. Learning roadmap (4 weeks)**  
+
+| Week | Goal | Topics / Resources (free / low‑cost) | Hands‑on activity |
+|------|------|--------------------------------------|-------------------|
+| **1** | **Foundations – Excel & basic statistics** | • Excel tutorials on Microsoft Learn (filters, pivot tables). <br>• Khan Academy “Statistics and probability” (mean, median, std dev, basic hypothesis testing). | • Clean a public CSV (e.g., Canada’s open data on COVID‑19 cases) in Excel, create pivot tables and a summary chart. |
+| **2** | **SQL basics** | • “SQL for Data Science” course on Coursera (audit mode). <br>• Mode Analytics SQL tutorial (SELECT, WHERE, JOIN, GROUP BY, ORDER BY). | • Import the same CSV into a local SQLite database; write queries to answer: total cases per province, month‑over‑month change, top 5 cities. |
+| **3** | **Data visualisation (Power BI or Tableau Public)** | • Power BI Guided Learning (Microsoft) – connect to data, build a report. <br>• Tableau Public “Getting Started” videos. | • Build an interactive dashboard (province map, time series) using the SQL‑derived tables. Publish to Power BI service or Tableau Public and share the link. |
+| **4** | **Intro to Python (pandas) + mini portfolio** | • “Python for Data Analysis” (free chapters on pandas). <br>• Jupyter Notebook basics (official docs). | • Re‑create one of the earlier analyses in a Jupyter notebook: load CSV with pandas, perform cleaning, compute stats, plot with matplotlib/seaborn, export a PNG. <br>• Compile the Excel workbook, SQL queries, Power BI dashboard, and notebook into a simple GitHub repo (README explains each artifact). |
+
+*Time management tip:* Allocate ~10 hours per week (e.g., 2 h/day on weekdays, 5 h on weekend). Focus on completing the hands‑on activity each week; that will give you tangible evidence for recruiters.
+
+---
+
+**5. Project recommendations (to showcase on a resume / portfolio)**  
+
+1. **COVID‑19 Canada Dashboard** – Use public health data, store in SQLite, query with SQL, visualise trends by province in Power BI or Tableau.  
+2. **Toronto Real‑Estate Price Explorer** – Pull a CSV from the Toronto Open Data portal, clean with pandas, calculate average price per neighbourhood, and plot a heat‑map.  
+3. **Employment Trends Analysis** – Use the Canadian Job Bank API (or a downloaded dataset), perform descriptive stats in Excel, and present findings in a short slide deck (focus on storytelling).  
+
+Each project should include: a brief problem statement, the tools used, key insights (e.g., “province X saw a 25 % increase in cases over 2 weeks”), and a link to the code/notebook or dashboard.
+
+---
+
+**6. Sources**  
+
+1. Sr. Data Analyst – Canada (remote) – Sutherland Global Services – https://www.jobs.sutherlandglobal.com/job-details/sr-data-analyst-canada-remote-in-vertical-others-jobs-1797858【406169-00】  
+2. Data Analyst career guide – Coursera – https://www.coursera.org/ca/articles/what-does-a-data-analyst-do-a-career-guide【c4623e-02】  
+3. Data Analyst – Fugro (Canada) – https://www.fugro.com/careers/jobs/R0032119-data-analyst-land【f06424-03】  
+4. Junior Data Analyst posting (LinkedIn) – https://www.linkedin.com/posts/sahil-patel-25589b30a_were-hiring-data-analysts-build-your-activity-7530701329959223296-JtoS【642478-04】
+
+=== Missing target role (expected 400, got 400) ===
+targetRole must be a non-empty string
+
+=== Bonus: weeksAvailable 8 (expected 200, got 200) ===
+**1. Current market requirements (from search)**  
+
+| Requirement (as listed in recent Indian job postings) | Evidence |
+|---|---|
+| Strong Java programming knowledge (Core Java, OOP, Collections, Exception handling) | “Strong Java programming knowledge, including Core Java, OOP, Collections, and Exception Handling.” – HireDoor job posting【https://hiredoor.in/jobs/java-backend-developer-6a68e0】 |
+| Experience with Spring Boot / Spring Framework and building RESTful APIs | “Experience with Spring Boot, Spring Framework, RESTful APIs, and Microservices Architecture.” – HireDoor posting【https://hiredoor.in/jobs/java-backend-developer-6a68e0】 |
+| Knowledge of Hibernate/JPA or other ORM tools and relational databases (MySQL, PostgreSQL) | “Knowledge of Hibernate/JPA/ORM and relational databases such as MySQL or PostgreSQL.” – HireDoor posting【https://hiredoor.in/jobs/java-backend-developer-6a68e0】 |
+| Understanding of micro‑services architecture | Same line as above (Microservices Architecture) – HireDoor posting【https://hiredoor.in/jobs/java-backend-developer-6a68e0】 |
+| Good grasp of Data Structures & Algorithms (DSA) and problem‑solving ability | “Good understanding of DSA, Git, Maven/Gradle, and debugging tools.” – HireDoor posting【https://hiredoor.in/jobs/java-backend-developer-6a68e0】 |
+| Version‑control (Git) and build tools (Maven or Gradle) | Same line – HireDoor posting【https://hiredoor.in/jobs/java-backend-developer-6a68e0】 |
+| Ability to design, develop, test, and maintain backend services; debugging skills | “Debug and maintain backend applications.” – HireDoor posting【https://hiredoor.in/jobs/java-backend-developer-6a68e0】 |
+| (For fresher roles) A deployed API project, clean code on GitHub, and basic understanding of authentication (JWT or session) are often expected | “One deployed API with at least CRUD endpoints… Authentication implemented (JWT or session‑based)… Code on GitHub with a readable commit history.” – EmaxIndia guide【https://www.emaxindia.in/what-is-backend-development-beginner-guide-2027】 |
+| Salary range for freshers is roughly ₹13 LPA – ₹15 LPA (≈ ₹1.1 – 1.3 Lakhs per month) – indicates market demand | Salary data in EmaxIndia guide【https://www.emaxindia.in/what-is-backend-development-beginner-guide-2027】 |
+
+*The above reflects a small sample of current postings (Java‑focused) and a career‑guide snapshot; it is not exhaustive of all backend roles in India.*
+
+---
+
+**2. Your existing strengths**  
+
+| Skill | Relevance |
+|---|---|
+| JavaScript | Useful for understanding asynchronous programming, JSON handling, and can be leveraged if you later target Node.js backend roles. |
+| Fresh graduate / fresher status | Employers expect entry‑level candidates to have strong fundamentals and a demonstrable project rather than years of experience. |
+
+---
+
+**3. Skill gaps and priorities**  
+
+| Priority | Missing / Weak Skill | Why it matters (based on market) |
+|---|---|---|
+| **High** | Java language fundamentals (Core Java, OOP, Collections, Exceptions) | Core requirement for most Java‑backend jobs. |
+| **High** | Spring Boot & REST API development | Most postings demand experience with Spring Boot and building RESTful services. |
+| **High** | Relational DB basics (SQL, MySQL/PostgreSQL) & ORM (Hibernate/JPA) | Required for data persistence in backend systems. |
+| **Medium** | Data Structures & Algorithms (DSA) | Frequently tested in technical interviews. |
+| **Medium** | Build tools (Maven/Gradle) & Git workflow | Needed for real‑world project setup and collaboration. |
+| **Medium** | Authentication (JWT) & basic security | Expected for a production‑ready API. |
+| **Low** | Containerisation (Docker) & cloud deployment (e.g., Railway, Render) | Helpful for showcasing a deployable project but not a strict hiring filter for freshers. |
+
+---
+
+**4. Learning roadmap (8 weeks)**  
+
+| Week | Goal | Topics / Resources (free / widely available) | Outcome |
+|---|---|---|---|
+| **1** | Java fundamentals | *Core Java syntax, data types, control flow, OOP concepts (classes, inheritance, polymorphism)* – use **Codecademy Java**, **Oracle Java Tutorials**. | Write simple console programs (e.g., calculator, file I/O). |
+| **2** | Collections & Exception handling + basic DSA | *ArrayList, HashMap, Set, exception hierarchy, try‑catch, custom exceptions* – practice problems on **LeetCode Easy** (arrays, strings, hash maps). | Small CLI app using collections (e.g., address book). |
+| **3** | Build tools & version control | *Maven basics (pom.xml, dependencies), Git basics (branching, PR workflow)* – follow **Maven Getting Started** and **GitHub Learning Lab**. | Initialize a Maven project on GitHub, push code. |
+| **4** | Intro to Spring Boot & REST | *Spring Initializr, @RestController, CRUD endpoints, Postman testing* – follow **Spring Boot Guides** (official “Building a RESTful Web Service”). | Create a simple “Todo” API with in‑memory list. |
+| **5** | Persistence layer (SQL + JPA) | *MySQL basics, JDBC, Spring Data JPA, entity mapping, repository pattern* – tutorial **Baeldung Spring Data JPA**. | Extend Todo API to store tasks in MySQL using JPA. |
+| **6** | Authentication & security basics | *Spring Security basics, JWT generation/validation, password hashing (BCrypt)* – **Spring Security Reference** tutorial. | Add user registration & login endpoints, protect Todo routes. |
+| **7** | Testing & error handling | *Unit testing with JUnit5, integration testing with SpringBootTest, global exception handling (ControllerAdvice)* – **JUnit 5 User Guide**. | Write tests for at least two endpoints; implement consistent error responses. |
+| **8** | Deployment & portfolio polish | *Dockerfile for Spring Boot, push to Docker Hub, deploy to Railway/Render (free tier), write README with project description, API docs (Swagger/OpenAPI)* – **Dockerizing Spring Boot** guide. | Live URL for the Todo API, GitHub repo with clean commit history, README, and Swagger UI. |
+
+*Each week assumes ~10‑12 hours of study/practice (fits the 8‑week availability). Adjust pace as needed.*
+
+---
+
+**5. Project recommendations**  
+
+1. **“Todo‑Manager API”** (full‑stack backend project)  
+   - **Features:** CRUD for tasks, user registration & login (JWT), task filtering, pagination.  
+   - **Tech stack:** Java 17, Spring Boot, Spring Data JPA, MySQL, Spring Security, Maven, Git, Docker.  
+   - **Deliverables:** Deployed API (e.g., https://todo‑manager.onrender.com), Swagger UI, GitHub repo with README, unit/integration tests, Dockerfile.  
+
+2. **“Simple E‑commerce Backend”** (optional stretch)  
+   - **Features:** Product catalog, cart management, order placement, basic admin CRUD.  
+   - **Adds:** Relationships (One‑To‑Many, Many‑To‑Many), transaction handling, basic payment‑mock.  
+
+*Both projects showcase the exact skills highlighted in the market requirements (Java, Spring Boot, REST, DB, authentication, testing, deployment). Choose the Todo‑Manager for the 8‑week window; the e‑commerce can be started later.*
+
+---
+
+**6. Sources**  
+
+1. https://hiredoor.in/jobs/java-backend-developer-6a68e0  
+2. https://www.emaxindia.in/what-is-backend-development-beginner-guide-2027  
+
+*No other URLs were retrieved that directly listed backend‑developer requirements for India in the past month.*
+
+=== AI Engineer, no AI skills (expected 200, got 200) ===
+**1. Current market requirements (from search)**  
+
+- **Entry‑level / Junior AI Engineer postings** (e.g., Intellina AI, Hyderabad) list:  
+  - Fresh graduate or 2024‑2027 batch, “strong AI sense” and proactive mindset.  
+  - No explicit hard‑skill list beyond basic Python knowledge; emphasis is on willingness to learn and contribute to AI product development.【2†url】  
+- **Mid‑level AI Engineer postings** (e.g., Cisco, Bangalore) require:  
+  - Minimum 2 years of software or AI development experience.  
+  - Proficiency in Python plus backend frameworks such as FastAPI/Flask, REST APIs, and testing tools (Pytest).  
+  - Practical experience building or deploying AI/GenAI solutions.【1†url】  
+- **General AI Engineer expectations in India** (observed across several listings):  
+  - Strong Python programming skills.  
+  - Familiarity with AI/ML libraries (e.g., TensorFlow, PyTorch, scikit‑learn, Hugging Face Transformers).  
+  - Understanding of data preprocessing, model training/evaluation, and basic deployment concepts (REST APIs, Docker).  
+  - For senior roles, additional requirements include cloud platforms (AWS/GCP/Azure), data pipelines, and LLM‑specific knowledge.  
+
+*Note:* The above reflects a small sample of recent job ads (last ≈ 30 days). It does not capture the full Indian AI‑engineer market, but it gives a reasonable snapshot of the most common entry‑ and mid‑level expectations.
+
+---
+
+**2. Your existing strengths**  
+
+- Basic Python syntax and programming concepts.  
+- Beginner‑level familiarity with coding (can write simple scripts).  
+
+---
+
+**3. Skill gaps and priorities**  
+
+| Priority | Missing skill / knowledge | Why it matters for entry‑level AI Engineer roles in India |
+|----------|---------------------------|-----------------------------------------------------------|
+| **High** | Python for data handling (pandas, NumPy) | Core for preprocessing datasets used in ML projects. |
+| **High** | Fundamental ML concepts & libraries (scikit‑learn) | Most junior roles expect ability to build simple models. |
+| **Medium** | Deep‑learning frameworks (TensorFlow or PyTorch) | Required for any AI/GenAI work; many postings mention “AI/ML frameworks”. |
+| **Medium** | Basic model deployment (FastAPI/Flask, Docker) | Even entry‑level positions often involve exposing a model as an API. |
+| **Low** | Cloud basics (AWS/GCP free tier) | Helpful for later stages, but not strictly required for the first junior role. |
+| **Low** | Version control (Git) & collaborative workflow | Expected in most software jobs; easy to pick up early. |
+
+---
+
+**4. Learning roadmap (4 weeks)**  
+
+| Week | Goal | Topics / Resources (free / widely available) | Practical output |
+|------|------|----------------------------------------------|-------------------|
+| **1** | Strengthen core Python & data handling | • Python refresher (variables, functions, OOP) <br>• pandas & NumPy basics (reading CSV, cleaning, basic stats) – *DataCamp Intro to Python for Data Science* (free trial) or *Kaggle Python* micro‑courses. | **Mini‑project:** Load a public dataset (e.g., Iris), clean it, compute summary stats, and save results to CSV. |
+| **2** | Intro to machine‑learning fundamentals | • Supervised learning concepts (regression, classification) <br>• scikit‑learn pipelines (train‑test split, model fitting, evaluation) – *scikit‑learn official tutorials* <br>• Simple models: Linear Regression, Logistic Regression, Decision Trees. | **Mini‑project:** Build a classifier (e.g., predict species of Iris) and report accuracy, confusion matrix. |
+| **3** | Deep learning basics & simple deployment | • PyTorch (or TensorFlow) fundamentals – *Official “Deep Learning with PyTorch: A 60‑minute Blitz”* <br>• Build a small neural net (e.g., MNIST digit classifier) <br>• FastAPI basics: create an endpoint that loads the trained model and returns predictions. | **Mini‑project:** Train MNIST model, wrap it in a FastAPI app, test locally with `curl` or Postman. |
+| **4** | Containerisation, version control, portfolio prep | • Git basics (clone, branch, commit, push) – *GitHub Learning Lab* <br>• Docker: write a Dockerfile for the FastAPI service, build and run container. <br>• Write a concise README, push code to a public GitHub repo. | **Final deliverable:** A GitHub repository containing the end‑to‑end pipeline (data → model → API) with Docker support; include a short video (≤2 min) demonstrating the API call. |
+
+*Time management tip:* Allocate ~10 h/week (≈2 h/day on weekdays, 4 h on weekend) to stay within the 4‑week window.
+
+---
+
+**5. Project recommendations**  
+
+1. **“Iris Classification API”** – end‑to‑end flow from CSV loading → scikit‑learn model → FastAPI endpoint → Docker container. Demonstrates data handling, ML, and deployment.  
+2. **“MNIST Digit Recognizer Service”** – simple CNN in PyTorch, served via FastAPI. Shows deep‑learning capability and model serving.  
+3. **“Sentiment‑Analysis Bot (optional extra)”** – use Hugging Face’s `distilbert-base-uncased-finetuned-sst-2-english` model, expose via API. Highlights familiarity with popular LLM/transformer libraries (good for future GenAI roles).  
+
+Each project should be version‑controlled on GitHub with clear documentation; they collectively cover the high‑priority skill gaps identified above.
+
+---
+
+**6. Sources**  
+
+- LinkedIn post: Cisco hiring 2024‑batch AI Engineers (Python, FastAPI/Flask, AI/GenAI) – https://www.linkedin.com/posts/vikram-singla-007_cisco-is-hiring-2024-batch-ai-engineers-activity-7528426235618713601-wp_N  
+- HireDoor – Junior AI Engineer at Intellina AI (fresh graduate, strong AI sense) – https://hiredoor.in/jobs/junior-ai-engineer-1eb2bd  
+- HireDoor – AI Engineer at AiSensy (2 years experience, Python, AI/ML frameworks) – https://hiredoor.in/jobs/ai-engineer-79ebb8  
+
+*No additional searches were needed; the above results provided sufficient evidence for the current market snapshot.*

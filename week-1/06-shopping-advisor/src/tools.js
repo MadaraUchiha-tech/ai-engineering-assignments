@@ -30,7 +30,7 @@ export const filterProductsTool = tool(
     schema: z.object({
       category: z.string().describe("Store category: laptop or accessories"),
       maxPrice: z.number().nonnegative().finite().optional().describe("Maximum price in INR, inclusive"),
-      minRamGB: z.number().positive().finite().optional().describe("Minimum RAM in GB, for example 16"),
+      minRamGB: z.number().nonnegative().finite().optional().describe("Minimum RAM in GB, for example 16"),
     }),
   },
 );

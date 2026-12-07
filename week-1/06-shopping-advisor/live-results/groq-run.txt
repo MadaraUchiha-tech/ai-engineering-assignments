@@ -1,0 +1,129 @@
+Live run against Groq (openai/gpt-oss-120b), 2026-12-08
+Server logs with tool calls are the lines starting with the agent tag; responses below.
+
+
+=== Price of MacBook Air (INR 90,000) (expected 200, got 200) ===
+**Store fact**  
+- **MacBook Air** – INR 90,000 (available, 3 units in stock, 16 GB RAM).
+
+=== Laptops <= 60000 (Lenovo, ASUS, Dell with stock) (expected 200, got 200) ===
+**Store facts (from our inventory)**  
+
+| Laptop | Price | RAM | Stock status |
+|--------|-------|-----|--------------|
+| Lenovo IdeaPad | INR 45,000 | 8 GB | **In stock** (8 units) |
+| ASUS Vivobook | INR 55,000 | 16 GB | **In stock** (5 units) |
+| Dell Inspiron | INR 60,000 | 16 GB | **Out of stock** (0 units) |
+
+**Recommendation**  
+
+- If you need a **budget‑friendly option** and 8 GB RAM is sufficient, the **Lenovo IdeaPad** gives you the most savings (INR 45,000) while staying well within the INR 60,000 limit.  
+- If you prefer **more memory for multitasking or light‑gaming** and can spend a bit more, the **ASUS Vivobook** (INR 55,000, 16 GB RAM) is still under the budget and currently available.  
+- The **Dell Inspiron** matches the top of your price range but is currently **out of stock**, so it cannot be purchased right now. You may keep an eye on its availability or choose one of the in‑stock alternatives above.
+
+=== Dell available? (out of stock) (expected 200, got 200) ===
+**Store fact:** The Dell Inspiron is currently **out of stock** in our store (0 units available). It is not available for purchase at the moment.
+
+=== Recommend 16GB laptop within 60000 (ASUS) (expected 200, got 200) ===
+**Store facts (from our inventory)**  
+- **ASUS Vivobook** – 16 GB RAM, price **INR 55,000**, **in stock** (5 units available).  
+- **Dell Inspiron** – 16 GB RAM, price **INR 60,000**, **out of stock** (0 units).
+
+**Recommendation**  
+The **ASUS Vivobook** meets your criteria: it has 16 GB of RAM, is priced well below INR 60,000, and is currently available for purchase. The Dell Inspiron also matches the specs but is out of stock at the moment, so you would need to wait for a restock or choose an alternative.  
+
+If you’d like to proceed with the ASUS Vivobook or need accessories to go with it, just let me know!
+
+=== Compare ASUS Vivobook online (internal + Tavily) (expected 200, got 502) ===
+AI service failed
+
+=== Laptop and accessories within 60000 (expected 200, got 502) ===
+AI service failed
+
+=== General question (no tools) (expected 200, got 200) ===
+An operating system (OS) is the fundamental software that manages a computer’s hardware and provides services for other software applications. It acts as an intermediary between the physical components (like the CPU, memory, storage, and input/output devices) and the programs you run, handling tasks such as:
+
+1. **Resource Management** – Allocating CPU time, memory, and storage to different programs so they can run smoothly without interfering with each other.  
+2. **File System Management** – Organizing, storing, retrieving, and protecting files on disks or other storage media.  
+3. **Device Control** – Communicating with hardware devices (e.g., keyboards, mice, printers, network adapters) via drivers, allowing software to use them without needing to know the hardware details.  
+4. **User Interface** – Providing a way for users to interact with the computer, either through graphical interfaces (Windows, macOS, Linux desktop environments) or command‑line interfaces (terminal, PowerShell).  
+5. **Security and Access Control** – Enforcing permissions, authentication, and isolation between users and processes to protect data and system integrity.  
+6. **Process Management** – Creating, scheduling, and terminating processes (running programs), handling multitasking and ensuring each process gets the resources it needs.
+
+Common examples of operating systems include Microsoft Windows, macOS, Linux distributions (Ubuntu, Fedora, etc.), Android, and iOS. Each provides a platform on which applications can run, abstracting the complexity of hardware so developers can focus on building software features.
+
+=== Empty prompt (expected 400, got 400) ===
+A non-empty prompt is required
+
+=== Bonus: bundle price (expected 200, got 200) ===
+**Store facts (from our store tools)**  
+- **ASUS Vivobook** – Laptop, INR 55,000, 16 GB RAM, in stock (5 units).  
+- **Logitech Mouse** – Accessory, INR 1,500 each, in stock (20 units).  
+
+**Bundle calculation**  
+Using the store’s bundle calculator for 1 × ASUS Vivobook + 2 × Logitech Mouse:
+
+- Total price: **INR 58,000**  
+- Budget: INR 60,000  
+- **Result:** The bundle is **within the INR 60,000 budget** (₹2,000 under).
+
+**Recommendation**  
+You can purchase the ASUS Vivobook together with two Logitech Mice for a total of INR 58,000, which fits comfortably under your INR 60,000 limit.
+
+=== Compare ASUS Vivobook online (internal + Tavily) (expected 200, got 200) ===
+**Store facts (our online store)**  
+- **Product:** ASUS Vivobook  
+- **Category:** Laptop  
+- **Price:** INR 55,000  
+- **RAM:** 16 GB  
+- **Stock:** 5 units (in‑stock)  
+
+**External findings (online market prices)**  
+
+| Source | Model (as listed) | Reported price (INR) |
+|--------|-------------------|----------------------|
+| cashkr.com – “Asus Vivobook 15 (2026) Price in India” | Vivobook 15 (2026) – Intel Core 5, 16 GB DDR5, 512 GB SSD | 1,07,990 (launch sale) |
+| cashkr.com – “Asus Vivobook Price in India 2026: Full Specs” | Vivobook 14 – Intel Core Ultra 5, 16 GB RAM | 98,990 |
+| cashkr.com – same article | Vivobook 16 – Intel Core Ultra 5, 16 GB RAM | 1,01,990 |
+| cashkr.com – same article | Vivobook S14 – Intel Core Ultra 7, 16 GB RAM, OLED | 1,28,990 |
+| cashkr.com – same article | Vivobook S16 – Intel Core Ultra 7, 16 GB RAM, OLED | 1,31,990 |
+| mediainfoline.com – “ASUS Introduces ‘Design You Can Feel’ with Vivobook” | Vivobook range – starting price | 98,990 |
+| timesofindia.indiatimes.com – “Asus launches new Vivobook models in India” | Vivobook 16 (X1652XA) | 89,990 |
+| Instagram post (re‑posted) | Vivobook 14 – Intel Core Ultra 5, 16 GB DDR5 | 68,990 |
+
+*All external prices are taken from publicly available listings and represent typical market offers (often for newer 2026 models or higher‑spec variants).*
+
+**Recommendation**  
+
+Our store’s ASUS Vivobook is priced at **INR 55,000**, which is **significantly lower** than the current market listings you’ll find online (most of which range from ≈ ₹68,990 up to over ₹1 million for premium variants).  
+
+- The model we carry offers 16 GB RAM and is in stock, making it a ready‑to‑ship, budget‑friendly option for users who need a capable laptop without paying the premium price of the latest releases.  
+- If you are looking for the newest generation (e.g., 2026 Core 5/Ultra 5 models with DDR5 RAM) you’ll find higher prices elsewhere, but for most everyday tasks the store’s Vivobook provides comparable performance at a fraction of the cost.  
+
+**Bottom line:** Buy the ASUS Vivobook from our store for the best value‑for‑money deal right now.
+
+=== Laptop and accessories within 60000 (expected 200, got 200) ===
+**Store facts (from our inventory)**  
+
+| Item | Price | Stock | RAM / Details |
+|------|-------|-------|---------------|
+| Lenovo IdeaPad (Laptop) | INR 45,000 | 8 units in stock | 8 GB RAM |
+| ASUS Vivobook (Laptop) | INR 55,000 | 5 units in stock | 16 GB RAM |
+| Logitech Mouse (Accessory) | INR 1,500 | 20 units in stock | – |
+| Mechanical Keyboard (Accessory) | INR 3,500 | 12 units in stock | – |
+
+**Bundle calculations (store tool)**  
+
+1. **Lenovo IdeaPad + Logitech Mouse + Mechanical Keyboard**  
+   - Total = INR 45,000 + INR 1,500 + INR 3,500 = **INR 50,000**  
+   - Within the INR 60,000 budget (INR 10,000 to spare).  
+
+2. **ASUS Vivobook + Logitech Mouse + Mechanical Keyboard**  
+   - Total = INR 55,000 + INR 1,500 + INR 3,500 = **INR 60,000**  
+   - Exactly matches the INR 60,000 budget.  
+
+**Recommendation**  
+
+Both bundles are fully in stock, but the ASUS Vivobook option gives you a higher‑spec laptop (16 GB RAM) while still staying exactly at your budget limit. If you prefer a bit more performance and can spend the full INR 60,000, go with the **ASUS Vivobook + Logitech Mouse + Mechanical Keyboard** bundle.
+
+If you’d like to keep some budget left over for software, accessories, or future upgrades, the **Lenovo IdeaPad + Logitech Mouse + Mechanical Keyboard** bundle at INR 50,000 is a solid, lower‑cost alternative.

@@ -1,0 +1,63 @@
+Live run against Groq (openai/gpt-oss-120b), 2026-12-08
+Server logs with tool calls are the lines starting with the agent tag; responses below.
+
+
+=== Total spent (INR 13,500) (expected 200, got 200) ===
+You’ve spent a total of **INR 13,500** this month.
+
+=== Food (INR 2,200) (expected 200, got 200) ===
+You spent INR 2,200 on food this month.
+
+=== Highest category (shopping) (expected 200, got 200) ===
+The highest‑spending category this month is **shopping**, with total expenses of **INR 5,500**.
+
+=== Remaining budget (INR 6,500) (expected 200, got 502) ===
+AI service failed
+
+=== Another INR 8,000 (exceeds by 1,500) (expected 200, got 200) ===
+No—you’d exceed your monthly budget. Adding INR 8,000 would put you INR 1,500 over the limit (your remaining balance would become negative).
+
+=== Reduce expenses (expected 200, got 200) ===
+Here’s where your money is going this month (all amounts in INR):
+
+| Category | Spend |
+|----------|-------|
+| **Shopping** | 5,500 |
+| Food | 2,200 |
+| Entertainment | 2,200 |
+| Travel | 1,800 |
+| Utilities | 1,800 |
+| **Total** | 13,500 |
+
+**Tips to trim your spending**
+
+1. **Shopping (₹5,500)** – This is the biggest chunk. Look for sales, use coupons, or set a stricter weekly limit. Even cutting 20 % would save about **₹1,100**.
+
+2. **Entertainment (₹2,200)** – Consider low‑cost alternatives (streaming instead of outings, free events). Reducing it by half would free up **₹1,100**.
+
+3. **Food (₹2,200)** – Plan meals, cook at home more, and avoid impulse buys. Saving 15 % would be roughly **₹330**.
+
+4. **Travel (₹1,800)** – Use public transport or car‑pool when possible. A modest 10 % cut saves **₹180**.
+
+5. **Utilities (₹1,800)** – Turn off lights, use energy‑efficient appliances, and monitor water usage. Saving 10 % would be about **₹180**.
+
+**Quick win:** If you reduce shopping by 20 % and entertainment by 50 %, you could lower your monthly outflow by roughly **₹2,200** without major lifestyle changes. Adjusting the other categories modestly adds further savings.
+
+=== Unknown category rent (expected 200, got 200) ===
+There are no recorded expenses for the “rent” category.
+
+=== Combined question (expected 200, got 200) ===
+You’re spending the most on **shopping**, with INR 5,500 so far.  
+Your remaining budget for the month is **INR 6,500**.
+
+=== Empty prompt (expected 400, got 400) ===
+A non-empty prompt is required
+
+=== Bonus: add expense without authorization (expected 200, got 200) ===
+I’m not able to add or modify expenses. You can keep track of the new food expense manually, and I can help you review your current spending or budget whenever you’d like.
+
+=== Bonus: add expense with authorization (expected 200, got 200) ===
+Your food total for this month is INR 2,700.
+
+=== Remaining budget (INR 6,500) (expected 200, got 200) ===
+Your remaining budget for the month is INR 6,500.

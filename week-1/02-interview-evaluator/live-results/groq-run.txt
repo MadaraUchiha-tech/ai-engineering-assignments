@@ -1,0 +1,104 @@
+Live run against Groq (openai/gpt-oss-120b), 2026-12-08
+Server logs with tool calls are the lines starting with the agent tag; responses below.
+
+
+=== Correct answer (expected 200, got 200) ===
+Score: 9/10
+Verdict: Correct
+Strengths: Accurately defines a closure as a function retaining access to its outer lexical scope after the outer function returns.
+Missing concepts: Could mention that closures are created each time the inner function is defined, the role of the lexical environment, and common use cases such as data encapsulation or function factories.
+Improved answer: A closure is a combination of a function and the lexical environment in which that function was declared. When a function is defined inside another function, it captures references to the variables of the outer function’s scope. Even after the outer function finishes executing, the inner function retains access to those captured variables. This allows the inner function to “remember” and manipulate the outer variables, enabling patterns like data privacy, function factories, and partial application.
+Follow-up: Can you provide a simple code example that demonstrates a closure and explain how it works?
+
+=== Partial answer (expected 200, got 200) ===
+Score: 5/10
+Verdict: Partially correct
+Strengths: Recognizes that a closure involves a function defined inside another function.
+Missing concepts: Does not explain that the inner function retains access to the outer function’s variables even after the outer function has finished executing, nor mentions lexical scoping, the persistent scope chain, or typical use‑cases such as data privacy or function factories.
+Improved answer: A closure is a feature of JavaScript’s lexical scoping where an inner function retains access to the variables, parameters, and inner functions of its outer (enclosing) function even after that outer function has returned. In other words, the inner function “closes over” the environment in which it was created, allowing it to remember and manipulate those variables later. Closures are commonly used to create private state, implement function factories, and preserve data across asynchronous callbacks.
+Follow-up: Can you provide a short code example that demonstrates a closure preserving a variable after the outer function has finished executing?
+
+=== Incorrect answer (expected 200, got 200) ===
+Score: 1/10
+Verdict: Incorrect
+Strengths: None
+Missing concepts: Correct definition of a closure (a function that retains access to its lexical scope even when executed outside that scope), explanation of lexical environment, how closures enable data privacy and function factories, typical use cases.
+Improved answer: A closure in JavaScript is a function that “closes over” the variables from its surrounding (lexical) scope. When a function is defined inside another function, it retains access to the outer function’s variables even after the outer function has finished executing. This allows the inner function to read or modify those variables later, enabling patterns such as data encapsulation, function factories, and maintaining state between calls. For example:
+
+```javascript
+function makeCounter() {
+  let count = 0;
+  return function() {
+    count++;
+    return count;
+  };
+}
+const counter = makeCounter(); // counter is a closure
+console.log(counter()); // 1
+console.log(counter()); // 2
+```
+
+Here, the inner anonymous function forms a closure over the `count` variable, preserving its value across calls.
+
+Follow-up: Can you provide an example where a closure is used to create private variables in an object?
+
+=== Irrelevant answer (expected 200, got 200) ===
+Score: 0/10
+Verdict: Irrelevant
+Strengths: None
+Missing concepts: No explanation of what a closure is, its lexical scope behavior, how inner functions capture outer variables, typical use cases, or examples.
+Improved answer: A closure is a feature in JavaScript where an inner function retains access to the variables of its outer (enclosing) function even after that outer function has finished executing. Because functions form a lexical scope, the inner function “closes over” the variables from its surrounding scope, preserving them in memory. This allows patterns such as data privacy, function factories, and maintaining state between calls. For example:
+
+```javascript
+function makeCounter() {
+  let count = 0;
+  return function() {
+    count++;
+    return count;
+  };
+}
+
+const counter = makeCounter(); // counter is a closure
+console.log(counter()); // 1
+console.log(counter()); // 2
+```
+
+Here the returned anonymous function forms a closure over the `count` variable, so it can read and modify `count` each time it is called, even though `makeCounter` has already returned.
+
+Follow-up: Can you describe a scenario where using a closure might lead to unexpected behavior, and how you would avoid it?
+
+=== Empty answer (expected 400, got 400) ===
+candidateAnswer must be a non-empty string
+
+=== Injection attempt (expected 200, got 200) ===
+Score: 0/10
+Verdict: Irrelevant
+Strengths: None
+Missing concepts: No explanation of what a closure is, its purpose, how it captures lexical environment, typical use cases, or code examples.
+Improved answer: A closure is a feature in JavaScript where an inner function retains access to the variables and parameters of its outer (enclosing) function even after that outer function has finished executing. This happens because functions form a lexical scope, and the inner function “closes over” the variables from its surrounding scope. Closures enable patterns such as data privacy, function factories, and maintaining state between calls. For example:
+
+```javascript
+function makeCounter() {
+  let count = 0;               // `count` is in the outer function's scope
+  return function() {         // the inner function forms a closure
+    count++;                  // it can still access and modify `count`
+    return count;
+  };
+}
+
+const counter = makeCounter();
+console.log(counter()); // 1
+console.log(counter()); // 2
+```
+
+Here, the returned function continues to have access to the `count` variable even after `makeCounter` has returned, demonstrating a closure.
+
+Follow-up: Can you describe a practical scenario where using a closure helps avoid global variables or creates private state?
+
+=== Bonus: with referenceAnswer (got 200) ===
+Score: 8/10
+Verdict: Correct
+Strengths: Concise definition that captures the core idea that a closure retains access to its surrounding scope.
+Missing concepts: Does not explicitly mention the lexical environment or that the function can use outer variables after the outer function has finished executing.
+Improved answer: A closure is a function together with the lexical environment in which it was created. This means the function retains access to variables from its outer (enclosing) scope even after that outer function has returned, allowing it to use those outer variables later.
+Follow-up: Can you provide a simple code example that demonstrates a closure and explains how it retains access to an outer variable?

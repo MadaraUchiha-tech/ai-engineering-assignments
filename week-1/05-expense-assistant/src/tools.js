@@ -45,7 +45,7 @@ export const breakdownTool = tool(
 );
 
 export const budgetTool = tool(
-  async (input) => run("get_budget_status", input, getBudgetStatus(input.proposedAmount)),
+  async (input) => run("get_budget_status", input, getBudgetStatus(input.proposedAmount ?? undefined)),
   {
     name: "get_budget_status",
     description:
@@ -54,7 +54,7 @@ export const budgetTool = tool(
       proposedAmount: z
         .number()
         .nonnegative()
-        .optional()
+        .nullish()
         .describe("Optional extra amount in INR the user is thinking of spending"),
     }),
   },

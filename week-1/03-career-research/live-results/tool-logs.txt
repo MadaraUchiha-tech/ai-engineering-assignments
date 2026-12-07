@@ -1,0 +1,10 @@
+[career] tool call: tavily_search {"query":"frontend developer job requirements India 2024","searchDepth":"basic","timeRange":"month"}
+[career] tool result from tavily_search: 8109 characters
+[career] tool call: tavily_search {"query":"backend developer job requirements India Node.js Express MongoDB","searchDepth":"basic","timeRange":"month"}
+[career] tool result from tavily_search: 10537 characters
+[career] tool call: tavily_search {"query":"backend developer job requirements Germany Node.js","searchDepth":"basic","timeRange":"month"}
+[career] tool result from tavily_search: 10207 characters
+[career] tool call: tavily_search {"query":"Data Analyst job requirements Canada 2024","searchDepth":"advanced","timeRange":"month"}
+[career] tool result from tavily_search: 8270 characters
+[career] tool call: tavily_search {"query":"backend developer job requirements India 2024","searchDepth":"basic","timeRange":"month"}
+[career] tool result from tavily_search: 6083 characters

@@ -1,0 +1,24 @@
+Live run against Groq (openai/gpt-oss-120b), 2026-12-08
+Server logs with tool calls are the lines starting with the agent tag; responses below.
+
+
+=== Library at 9 PM (expected 200, got 200) ===
+Yes, you can enter the library at 9 PM—the library is open from 8 AM to 10 PM.
+
+=== Fee deadline (expected 200, got 200) ===
+The semester fee must be paid by **December 5**. If you need more details or have any issues, feel free to contact the university’s finance office.
+
+=== Attendance 70% (expected 200, got 200) ===
+No, 70 % attendance does not meet the university’s requirement. Students must maintain a minimum attendance of 75 %, so you’re currently below the threshold. You may want to discuss your situation with the academic administration to see what options are available.
+
+=== Two topics (expected 200, got 200) ===
+Examinations start on December 15, and the semester fee must be paid by December 5. If you need any more details, feel free to ask!
+
+=== Missing info (expected 200, got 200) ===
+I’m sorry, but I don’t have that information. Please contact the university’s housing or IT administration for the hostel Wi‑Fi password.
+
+=== Scholarship 9.2 CGPA (expected 200, got 200) ===
+You’re eligible to apply for a merit scholarship, since a CGPA above 9 meets the university’s eligibility threshold. However, eligibility does not guarantee that you will receive the scholarship; the final award depends on the selection process. Good luck with your application!
+
+=== Empty prompt (expected 400, got 400) ===
+A non-empty prompt is required

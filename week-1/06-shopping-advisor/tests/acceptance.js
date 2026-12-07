@@ -16,6 +16,8 @@ const tests = [
 ];
 
 for (const [name, prompt, expected] of tests) {
+  if (process.env.ACCEPTANCE_ONLY && !name.includes(process.env.ACCEPTANCE_ONLY)) continue;
+  await new Promise((r) => setTimeout(r, Number(process.env.ACCEPTANCE_DELAY_MS || 0)));
   const res = await fetch(`${base}/shopping/chat`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },

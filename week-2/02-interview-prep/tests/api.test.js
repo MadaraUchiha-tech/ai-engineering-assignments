@@ -66,7 +66,7 @@ async function main() {
   record('failed calls created no practice set', (await PracticeSet.countDocuments()) === 0);
   record('failed calls created no review', (await AnswerReview.countDocuments()) === 0);
 
-  if (process.env.GROQ_API_KEY || process.env.GEMINI_API_KEY) {
+  if (process.env.GROQ_API_KEY || process.env.GEMINI_API_KEY || process.env.COHERE_API_KEY) {
     r = await call('POST', '/api/practice/generate', { profileId, questionCount: 5 });
     record('live generate -> 201', r.status === 201, `status ${r.status}`);
     record('live generate persisted a set', (await PracticeSet.countDocuments({ profileId })) === 1);

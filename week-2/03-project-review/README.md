@@ -40,5 +40,6 @@ tests/api.test.js                    API tests including an injection submission
 ## Evidence
 
 - `screenshots/01-dashboard.png` - the running UI with a saved rubric and submission
+- `screenshots/02-live-review.png` - a real rubric-grounded draft, approved with instructor text
 - `evidence/api-tests.txt` - the test run output
 - `evidence/http-log.txt` - sanitized request/response log of every tested scenario

@@ -14,6 +14,14 @@ PASS  approve: unknown review -> 404  (status 404)
 PASS  approve: invalid id -> 400  (status 400)
 PASS  no review created by failed draft calls
 PASS  submission still pending after failed draft
-SKIP  live model scenarios: no GROQ_API_KEY or GEMINI_API_KEY configured
+PASS  live draft -> 201  (status 201)
+PASS  live draft is not approved
+PASS  live draft mentions supplied evidence
+PASS  live draft for injection sample -> 201  (status 201)
+PASS  approve -> 200 approved
+PASS  approval stored separately from draft
+PASS  submission marked reviewed
+PASS  second approval -> 409  (status 409)
+PASS  reviews list persists draft and approved text
 
-12/12 checks passed
+21/21 checks passed

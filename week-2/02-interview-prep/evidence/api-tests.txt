@@ -18,6 +18,13 @@ PASS  reviews: unknown profile -> 404  (status 404)
 PASS  reviews: invalid id -> 400  (status 400)
 PASS  failed calls created no practice set
 PASS  failed calls created no review
-SKIP  live model scenarios: no GROQ_API_KEY or GEMINI_API_KEY configured
+PASS  live generate -> 201  (status 201)
+PASS  live generate persisted a set
+PASS  live generate returned a numbered list
+PASS  live generate for Advanced -> 201  (status 201)
+PASS  live review (correct answer) -> 201  (status 201)
+PASS  live review persisted feedback
+PASS  live review (injection attempt) -> 201 and feedback saved  (status 201)
+PASS  live reviews list -> 200 with two entries  (count 2)
 
-16/16 checks passed
+24/24 checks passed

@@ -76,7 +76,7 @@ async function main() {
   record('no plan was written by any failed call', before === 0, `plans ${before}`);
 
   // --- live model scenarios, only when a provider is configured ---
-  if (process.env.GROQ_API_KEY || process.env.GEMINI_API_KEY) {
+  if (process.env.GROQ_API_KEY || process.env.GEMINI_API_KEY || process.env.COHERE_API_KEY) {
     r = await call('POST', '/api/plans/preview', { goalId });
     const preview = r.body;
     record('live preview -> 200', r.status === 200, `status ${r.status}`);

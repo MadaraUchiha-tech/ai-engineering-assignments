@@ -76,7 +76,7 @@ async function main() {
   record('no review created by failed draft calls', (await Review.countDocuments()) === 0);
   record('submission still pending after failed draft', (await Submission.findById(submissionId)).status === 'pending');
 
-  if (process.env.GROQ_API_KEY || process.env.GEMINI_API_KEY) {
+  if (process.env.GROQ_API_KEY || process.env.GEMINI_API_KEY || process.env.COHERE_API_KEY) {
     r = await call('POST', `/api/submissions/${submissionId}/reviews`);
     record('live draft -> 201', r.status === 201, `status ${r.status}`);
     const reviewId = r.body?._id;

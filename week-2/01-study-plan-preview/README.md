@@ -40,5 +40,6 @@ tests/api.test.js                   API + date tests, including the failure path
 ## Evidence
 
 - `screenshots/01-goal-and-preview.png` - the running UI with a saved goal
+- `screenshots/02-live-plan-saved.png` - a real model-generated five-day plan saved through confirm
 - `evidence/api-tests.txt` - the test run output
 - `evidence/http-log.txt` - sanitized request/response log of every tested scenario

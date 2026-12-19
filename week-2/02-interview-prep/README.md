@@ -40,5 +40,6 @@ tests/api.test.js                    API tests with negative cases and an inject
 ## Evidence
 
 - `screenshots/01-workspace.png` - the running UI with a saved profile
+- `screenshots/02-live-feedback.png` - real generated questions and real saved evaluator feedback in the history
 - `evidence/api-tests.txt` - the test run output
 - `evidence/http-log.txt` - sanitized request/response log of every tested scenario

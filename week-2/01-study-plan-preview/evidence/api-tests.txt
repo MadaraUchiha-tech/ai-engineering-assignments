@@ -16,6 +16,14 @@ PASS  confirm: blank text -> 400  (status 400)
 PASS  confirm: stale goal version -> 409  (status 409)
 PASS  confirm: unknown goal -> 404  (status 404)
 PASS  no plan was written by any failed call  (plans 0)
-SKIP  live model scenarios: no GROQ_API_KEY or GEMINI_API_KEY configured
+PASS  live preview -> 200  (status 200)
+PASS  live preview: 5 inclusive days  (days 5)
+PASS  live preview: 7.5 hour budget  (hours 7.5)
+PASS  live preview: plain text plan returned
+PASS  live preview wrote nothing to Mongo
+PASS  live confirm -> 201  (status 201)
+PASS  live confirm: source ai + matching goalId
+PASS  live confirm: exactly one saved plan
+PASS  second goal for stale test created
 
-14/14 checks passed
+23/23 checks passed

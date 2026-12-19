@@ -32,4 +32,4 @@ npm run test:api            # deterministic API checks (no model needed)
 
 Without `MONGODB_URI` the app starts its own in-memory MongoDB, so the same Mongoose models and queries run with no external service. Point `MONGODB_URI` at a real MongoDB to keep data between runs.
 
-`GROQ_API_KEY` (OpenAI-compatible, free tier) or `GEMINI_API_KEY` (the class provider) is required for the model-backed endpoints. With no key those endpoints return HTTP 502 with a clear message, which is also one of the tested failure paths.
+`COHERE_API_KEY` (free trial key, OpenAI-compatible endpoint), `GROQ_API_KEY` (free tier) or `GEMINI_API_KEY` (the class provider) is required for the model-backed endpoints; set `LLM_PROVIDER` to cohere, groq or gemini to match. With no key those endpoints return HTTP 502 with a clear message, which is also one of the tested failure paths.

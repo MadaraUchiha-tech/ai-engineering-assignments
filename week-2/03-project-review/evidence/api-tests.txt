@@ -1,0 +1,19 @@
+
+> ai-project-review-dashboard@1.0.0 test:api
+> node tests/api.test.js
+
+PASS  rubric: no criteria -> 400  (status 400)
+PASS  rubric: valid -> 201  (status 201)
+PASS  submission: unknown rubric -> 404  (status 404)
+PASS  submission: empty project name -> 400  (status 400)
+PASS  submission: valid -> 201  (status 201)
+PASS  submission: injection sample -> 201  (status 201)
+PASS  draft: unknown submission -> 404  (status 404)
+PASS  draft: invalid id -> 400  (status 400)
+PASS  approve: unknown review -> 404  (status 404)
+PASS  approve: invalid id -> 400  (status 400)
+PASS  no review created by failed draft calls
+PASS  submission still pending after failed draft
+SKIP  live model scenarios: no GROQ_API_KEY or GEMINI_API_KEY configured
+
+12/12 checks passed

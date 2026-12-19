@@ -1,0 +1,23 @@
+
+> ai-interview-prep-workspace@1.0.0 test:api
+> node tests/api.test.js
+
+PASS  profile: empty role -> 400  (status 400)
+PASS  profile: bad experience level -> 400  (status 400)
+PASS  profile: empty topics -> 400  (status 400)
+PASS  profile: valid -> 201  (status 201)
+PASS  second profile (Beginner) -> 201
+PASS  list profiles -> 200 with two records  (count 2)
+PASS  generate: count 0 -> 400  (status 400)
+PASS  generate: count 11 -> 400  (status 400)
+PASS  generate: unknown profile -> 404  (status 404)
+PASS  generate: invalid id -> 400  (status 400)
+PASS  review: blank answer -> 400  (status 400)
+PASS  review: unknown profile -> 404  (status 404)
+PASS  reviews: unknown profile -> 404  (status 404)
+PASS  reviews: invalid id -> 400  (status 400)
+PASS  failed calls created no practice set
+PASS  failed calls created no review
+SKIP  live model scenarios: no GROQ_API_KEY or GEMINI_API_KEY configured
+
+16/16 checks passed

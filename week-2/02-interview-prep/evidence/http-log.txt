@@ -1,0 +1,14 @@
+POST /api/profiles request={"role":"","experienceLevel":"Intermediate","topics":["React"]} -> 400 response={"error":"role is required"}
+POST /api/profiles request={"role":"Frontend Developer","experienceLevel":"Expert","topics":["React"]} -> 400 response={"error":"experienceLevel must be Beginner, Intermediate or Advanced"}
+POST /api/profiles request={"role":"Frontend Developer","experienceLevel":"Intermediate","topics":[]} -> 400 response={"error":"topics must be a non-empty array of strings"}
+POST /api/profiles request={"role":"Frontend Developer","experienceLevel":"Intermediate","topics":["JavaScript","React","browser APIs"]} -> 201 response={"role":"Frontend Developer","experienceLevel":"Intermediate","topics":["JavaScript","React","browser APIs"],"_id":"6b26637a698cdf310f5bd56b","createdAt":"2026-12-19T10:59:06.223Z","updatedAt":"2026-12-19T10:59:06.223Z","__v":0}
+POST /api/profiles request={"role":"Backend Developer","experienceLevel":"Beginner","topics":["Node.js"]} -> 201 response={"role":"Backend Developer","experienceLevel":"Beginner","topics":["Node.js"],"_id":"6b26637a698cdf310f5bd56d","createdAt":"2026-12-19T10:59:06.245Z","updatedAt":"2026-12-19T10:59:06.245Z","__v":0}
+GET /api/profiles request=- -> 200 response=[{"_id":"6b26637a698cdf310f5bd56d","role":"Backend Developer","experienceLevel":"Beginner","topics":["Node.js"],"createdAt":"2026-12-19T10:59:06.245Z","updatedAt":"2026-12-19T10:59:06.245Z","__v":0},{"_id":"6b26637a698cdf310f5bd56b","role":"Frontend Developer","experienceLevel":"Intermediate","topics":["JavaScript","React","browser APIs"],"createdAt":"2026-12-19T10:59:06.223Z","updatedAt":"2026-12
+POST /api/practice/generate request={"profileId":"6b26637a698cdf310f5bd56b","questionCount":0} -> 400 response={"error":"questionCount must be an integer between 1 and 10"}
+POST /api/practice/generate request={"profileId":"6b26637a698cdf310f5bd56b","questionCount":11} -> 400 response={"error":"questionCount must be an integer between 1 and 10"}
+POST /api/practice/generate request={"profileId":"507f1f77bcf86cd799439011","questionCount":5} -> 404 response={"error":"Profile not found"}
+POST /api/practice/generate request={"profileId":"bad","questionCount":5} -> 400 response={"error":"profileId must be a valid id"}
+POST /api/practice/review request={"profileId":"6b26637a698cdf310f5bd56b","question":"Explain closures","answer":"   "} -> 400 response={"error":"answer is required"}
+POST /api/practice/review request={"profileId":"507f1f77bcf86cd799439011","question":"q","answer":"a"} -> 404 response={"error":"Profile not found"}
+GET /api/profiles/507f1f77bcf86cd799439011/reviews request=- -> 404 response={"error":"Profile not found"}
+GET /api/profiles/not-an-id/reviews request=- -> 400 response={"error":"profile id must be valid"}

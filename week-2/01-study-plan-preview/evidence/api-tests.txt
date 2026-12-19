@@ -1,0 +1,21 @@
+
+> ai-study-plan-generator@1.0.0 test:api
+> node tests/api.test.js
+
+PASS  inclusive days: deadline today = 1
+PASS  inclusive days: 4 days ahead = 5
+PASS  past deadline rejected
+PASS  over 30 days rejected
+PASS  create goal: empty topics -> 400  (status 400)
+PASS  create goal: valid -> 201  (status 201)
+PASS  preview: invalid id -> 400  (status 400)
+PASS  preview: unknown goal -> 404  (status 404)
+PASS  preview: past deadline -> 400  (status 400)
+PASS  preview: over 30 days -> 400  (status 400)
+PASS  confirm: blank text -> 400  (status 400)
+PASS  confirm: stale goal version -> 409  (status 409)
+PASS  confirm: unknown goal -> 404  (status 404)
+PASS  no plan was written by any failed call  (plans 0)
+SKIP  live model scenarios: no GROQ_API_KEY or GEMINI_API_KEY configured
+
+14/14 checks passed

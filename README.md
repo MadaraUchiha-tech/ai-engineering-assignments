@@ -30,3 +30,15 @@ Each folder has its own README with the endpoint, example requests and how the a
 
 - `npm run test:validation` checks the HTTP 400 cases and needs no API key.
 - `npm run test:live` sends the acceptance requests to a running server and needs real keys.
+
+## Week 2 - full-stack AI applications
+
+Week 2 moves from standalone Express services to MERN applications with a React UI and MongoDB persistence. See [`week-2/README.md`](week-2/README.md).
+
+| # | Assignment | Folder | Core idea |
+| --- | --- | --- | --- |
+| 01 | Personalized AI Study Plan Generator | `week-2/01-study-plan-preview` | Preview an AI plan, save only after the student confirms |
+| 02 | AI Interview Preparation Workspace | `week-2/02-interview-prep` | Separate interviewer and evaluator prompts, saved feedback |
+| 03 | AI Project Submission Review Dashboard | `week-2/03-project-review` | Rubric-grounded draft with explicit instructor approval |
+
+Each project has its own `package.json`, `.env.example`, `.gitignore`, README with API contracts, API tests covering the negative paths, screenshots of the running UI and a saved request/response log. Run `npm run test:api` in any of them for the deterministic checks.
